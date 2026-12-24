@@ -2,6 +2,7 @@
 Interactive Excel dashboard analysing 197,430 Swiggy dish listings across 28 Indian cities — KPIs, PivotTables, slicers, charts, ratings, pricing and customer sentiment insights.
 # Swiggy Dashboard — Excel Data Analysis
 
+![Swiggy Dashboard](dashboard.png)
 An interactive Microsoft Excel dashboard analysing **197,430 Swiggy dish listings** across **28 states and 28 cities in India** (January–August 2025). The dashboard brings KPIs, charts, a map and slicers together on one screen, so restaurant, dish, price, rating and customer-sentiment patterns can be understood in a few clicks.
 
 ## Key KPIs
