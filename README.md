@@ -68,7 +68,7 @@ An interactive Microsoft Excel dashboard analysing **197,430 Swiggy dish listing
 
 ## Presentation
 
-A 12-slide project presentation is included in this repository: `swiggy-dashboard-presentation.pdf`.
+A 12-slide project presentation is included in this repository: `Swiggy Dashboard Presentation PDF.pdf`.
 
 ## Author
 
